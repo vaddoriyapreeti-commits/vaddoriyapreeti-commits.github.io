@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tapix — Daily Expense Tracker</title>
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --accent: #20b879;
+      --accent-soft: rgba(32, 184, 121, 0.12);
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 28px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 36px;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+    }
+    .card h2 {
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+    .card p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .highlight {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px;
+      margin-bottom: 28px;
+    }
+    .highlight h2 {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+    .highlight p {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+    .highlight p:last-child { margin-bottom: 0; }
+    footer {
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+      padding-top: 12px;
+    }
+    footer nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">iOS • Privacy-First Finance</span>
+      <h1>Tapix</h1>
+      <p class="subtitle">Daily Expense Tracker — log expenses in seconds with Double-Tap Back Tap, Siri, Home &amp; Lock Screen Widgets, PDF Statements, and optional Google Sheets Sync.</p>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Instant Back Tap &amp; Siri</h2>
+        <p>Double-tap the back of your iPhone or ask Siri to log Type, Amount, Category, Payment Method, and Note silently without even opening the app.</p>
+      </div>
+      <div class="card">
+        <h2>Budgets &amp; Analytics</h2>
+        <p>Separate Expense and Credit categories, custom billing cycles, early budget threshold alerts, and clear spending breakdown charts.</p>
+      </div>
+      <div class="card">
+        <h2>Widgets &amp; PDF Reports</h2>
+        <p>Small, Medium, Large, and Lock Screen widgets keep today's spend and monthly budget visible, with 1-tap A4 PDF Statement downloads.</p>
+      </div>
+    </section>
+
+    <section class="highlight">
+      <h2>Optional Google Sheets Sync</h2>
+      <p>Tapix stores all your financial data locally on your device. If you choose to connect your Google account inside <strong>Settings &rarr; Google Sheets Sync</strong>, Tapix uses OAuth 2.0 to create or link your personal <strong>Tapix Expenses</strong> spreadsheet and syncs entries directly from your iPhone to Google Sheets API v4.</p>
+      <p>We do not operate any backend servers, sell data, or collect personal financial information.</p>
+    </section>
+
+    <footer>
+      <nav>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="mailto:pulseoneapps@gmail.com">Support: pulseoneapps@gmail.com</a>
+      </nav>
+      <p>&copy; 2026 Tapix (PulseOne). All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
